@@ -43,8 +43,6 @@
 
 <div align="center">
 
-<img src="https://www.gitskins.com/api/section/stats?username=adriennie&theme=neon&style=aura" width="100%" alt="GitHub stats"/>
-
 <img src="https://www.gitskins.com/api/section/heatmap?username=adriennie&theme=neon&style=aura" width="100%" alt="Contribution heatmap"/>
 
 </div>
